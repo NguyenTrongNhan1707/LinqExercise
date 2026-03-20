@@ -15,7 +15,7 @@ namespace LinqExercise
         static void Main(string[] args)
         {
             Console.WriteLine("Hoten: Nguyen Trong Nhan - MSV: 23115053122125 - LHP: 225LTC#02");
-            Console.WriteLine("Bai8: Loc sinh vien diem >=8");
+            Console.WriteLine("Bai9: Lay danh sach ten sinh vien");
             List<Student> students = new List<Student>
             {
                 new Student{Id=1, Name="An", Score=8},
@@ -23,11 +23,11 @@ namespace LinqExercise
                 new Student{Id=3, Name="Chi", Score=9},
                 new Student{Id=4, Name="Dung", Score=7}
             };
-            var highScoringStudents = students.Where(s => s.Score >= 8);
-            Console.WriteLine("Sinh vien diem >= 8:");
-            foreach (var student in highScoringStudents)
+            var studentNames = students.Select(s => s.Name);
+            Console.WriteLine("Danh sach ten sinh vien:");
+            foreach (var name in studentNames)
             {
-                Console.WriteLine($"Id: {student.Id}, Name: {student.Name}, Score: {student.Score}");
+                Console.WriteLine(name);
             }
         }
         
