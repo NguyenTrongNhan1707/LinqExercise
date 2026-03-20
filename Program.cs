@@ -9,11 +9,11 @@ namespace LinqExercise
         static void Main(string[] args)
         {
             Console.WriteLine("Hoten: Nguyen Trong Nhan - MSV: 23115053122125 - LHP: 225LTC#02");
-            Console.WriteLine("Bai15: Loai bo phan tu trung lap");
+            Console.WriteLine("Bai16: Tinh tong");
             List<int> numbers = new List<int>() { 1, 2, 2, 3, 4, 4, 5 };
             Console.WriteLine("Danh sach ban dau: " + string.Join(", ", numbers));
-            var distinctNumbers = numbers.Distinct();
-            Console.WriteLine("Danh sach sau khi loai bo phan tu trung lap: " + string.Join(", ", distinctNumbers));
+            var sum = numbers.Sum();
+            Console.WriteLine("Tong cac phan tu trong danh sach: " + sum);
         }
         
     }
