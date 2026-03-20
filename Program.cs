@@ -13,9 +13,9 @@ namespace LinqExercise
 
             List<int> numbers = new List<int> { 1, 2, 5, 6, 9, 10, 4, 19 };
             Console.WriteLine("Cac so ban dau: " + string.Join(", ", numbers));
-            var result = numbers.OrderBy(n => n);
+            var result = numbers.OrderByDescending(n => n);
 
-            Console.WriteLine("Cac so duoc sap xep theo trinh tu tang dan: " + string.Join(", ", result));
+            Console.WriteLine("Cac so duoc sap xep theo trinh tu giam dan: " + string.Join(", ", result));
             Console.ReadLine();
         }
     }
