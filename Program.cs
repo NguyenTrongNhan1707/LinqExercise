@@ -15,7 +15,7 @@ namespace LinqExercise
         static void Main(string[] args)
         {
             Console.WriteLine("Hoten: Nguyen Trong Nhan - MSV: 23115053122125 - LHP: 225LTC#02");
-            Console.WriteLine("Bai13: Lay sinh vien dau tien co diem >7");
+            Console.WriteLine("Bai14: Kiem tra sinh vien co rot khong (Score < 5)");
             List<Student> students = new List<Student>
             {
                 new Student{Id=1, Name="An", Score=8},
@@ -23,14 +23,14 @@ namespace LinqExercise
                 new Student{Id=3, Name="Chi", Score=9},
                 new Student{Id=4, Name="Dung", Score=7}
             };
-            var dat = students.FirstOrDefault(s => s.Score > 7);
-            if (dat != null)
+            var rot = students.Any(s => s.Score < 5);
+            if (rot)
             {
-                Console.WriteLine($"Sinh vien dau tien co diem >7 la: {dat.Name} - {dat.Score}");
+                Console.WriteLine("Co sinh vien rot");
             }
             else
             {
-                Console.WriteLine("Khong co sinh vien nao co diem >7");
+                Console.WriteLine("Khong co sinh vien rot");
             }
         }
         
