@@ -9,10 +9,11 @@ namespace LinqExercise
         static void Main(string[] args)
         {
             Console.WriteLine("Hoten: Nguyen Trong Nhan - MSV: 23115053122125 - LHP: 225LTC#02");
-            Console.WriteLine("Bai6: Dem so chan");
-            List<int> numbers = new List<int> { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 };
-            int evenCount = numbers.Count(n => n % 2 == 0);
-            Console.WriteLine($"So luong phan tu chan: {evenCount}");
+            Console.WriteLine("Bai7:Kiem tra so co lon hon 10 khong");
+            List<int> numbers = new List<int>() { 1, 20, 9, 11, 8, 2, 3, 44, 21, 10 };
+            Console.WriteLine("Danh sach so: " + string.Join(", ", numbers));
+            bool result = numbers.Any(n => n > 10);
+            Console.WriteLine("Co so nao lon hon 10 khong? \n" + (result ? "Co" : "Khong") );
         }
     }
 }
