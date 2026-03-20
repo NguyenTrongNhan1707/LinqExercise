@@ -9,12 +9,13 @@ namespace LinqExercise
         static void Main(string[] args)
         {
             Console.WriteLine("Hoten: Nguyen Trong Nhan - MSV: 23115053122125 - LHP: 225LTC#02");
-            Console.WriteLine("Bai2: Loc cac so lon hon 5");
+            Console.WriteLine("Bai3: Sap xep tang dan");
 
-            List<int> numbers = new List<int> { 1, 2, 3, 4, 5, 6, 7, 8 };
-            var result = numbers.Where(n => n > 5);
+            List<int> numbers = new List<int> { 1, 2, 5, 6, 9, 10, 4, 19 };
+            Console.WriteLine("Cac so ban dau: " + string.Join(", ", numbers));
+            var result = numbers.OrderBy(n => n);
 
-            Console.WriteLine("Cac so > 5 la: " + string.Join(", ", result));
+            Console.WriteLine("Cac so duoc sap xep theo trinh tu tang dan: " + string.Join(", ", result));
             Console.ReadLine();
         }
     }
