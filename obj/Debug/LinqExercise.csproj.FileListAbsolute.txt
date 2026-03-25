@@ -1,0 +1,8 @@
+C:\LTC#\LinqExercise\LinqExercise\bin\Debug\LinqExercise.exe.config
+C:\LTC#\LinqExercise\LinqExercise\bin\Debug\LinqExercise.exe
+C:\LTC#\LinqExercise\LinqExercise\bin\Debug\LinqExercise.pdb
+C:\LTC#\LinqExercise\LinqExercise\obj\Debug\LinqExercise.csproj.AssemblyReference.cache
+C:\LTC#\LinqExercise\LinqExercise\obj\Debug\LinqExercise.csproj.CoreCompileInputs.cache
+C:\LTC#\LinqExercise\LinqExercise\obj\Debug\LinqExercise.exe
+C:\LTC#\LinqExercise\LinqExercise\obj\Debug\LinqExercise.pdb
+C:\LTC#\LinqExercise\LinqExercise\obj\Debug\LinqExercise.exe.config
